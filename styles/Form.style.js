@@ -1,6 +1,7 @@
 import { StyleSheet } from "react-native";
 
-const getStyles = (colors) => {
+const getStyles = (colors,isLoading) => {
+  const btnBg = isLoading ? "gray" : colors.mainPurple;
   const formStyles = StyleSheet.create({
     form: {
       gap: 30,
@@ -9,7 +10,7 @@ const getStyles = (colors) => {
       gap: 20,
     },
     btn: {
-      backgroundColor: colors.mainPurple,
+      backgroundColor: btnBg,
       padding: 12,
       borderRadius: 6,
     },

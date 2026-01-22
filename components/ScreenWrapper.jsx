@@ -4,11 +4,11 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { getStyles } from "../styles/ScreenWrapper.style";
 import CircleLayer from "./CircleLayer";
 
-const ScreenWrapper = ({ topGap, children }) => {
+const ScreenWrapper = ({ topGap, children,withCircle }) => {
   const wrapperStyles = useMemo(() => getStyles(topGap), [topGap]);
   return (
     <>
-      <CircleLayer />
+      {withCircle && <CircleLayer />}
       <SafeAreaView>
         <KeyboardAvoidingView
           behavior={Platform.OS === "ios" ? "padding" : "height"}

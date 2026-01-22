@@ -10,6 +10,7 @@ import {
 
 const colors = {
   light: {
+    lightText: "#eee",
     mainBg: "#eee",
     mainText: "#090808",
     majorText: "#e3e3e3",
@@ -18,8 +19,13 @@ const colors = {
     mainYellow: "#edc02c",
     mainRed: "#ec1111",
     lightRed: "#f5cccc",
+    mainGreen: "#66f45e",
+    grayBg: "#d1d1d1",
+    glassBg: "rgba(255, 255, 255, 0.4)",
+    glassBorder: "rgba(182, 182, 182, 0.7)",
   },
   dark: {
+    lightText: "#eee",
     mainBg: "#090f30",
     mainText: "#eee",
     majorText: "#eaeaea",
@@ -28,6 +34,10 @@ const colors = {
     mainYellow: "#ffd650",
     mainRed: "#ffb4b4",
     lightRed: "#d30909",
+    mainGreen: "#a5efa1",
+    grayBg: "#b6b6b6",
+    glassBg: "rgba(238, 238, 238, 0.135)",
+    glassBorder:"rgba(255, 255, 255, 0.3)"
   },
 };
 

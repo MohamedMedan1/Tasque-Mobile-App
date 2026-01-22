@@ -1,11 +1,14 @@
-import { View } from "react-native-web";
+import MainTitle from "../../components/MainTitle";
+import TabScreen from "../../components/TabScreen";
+import DarkModeCard from "../../components/DarkModeCard";
 
 const Settings = () => {
   return (
-    <View>
-      Settings
-    </View>
+    <TabScreen>
+      <MainTitle content={"App Settings"} />
+      <DarkModeCard/>
+    </TabScreen>
   );
-}
+};
 
 export default Settings;

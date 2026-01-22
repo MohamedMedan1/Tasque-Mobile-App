@@ -2,16 +2,18 @@ import { Controller, useForm } from "react-hook-form";
 import ErrorMsg from "./ErrorMsg";
 import Form from "./Form";
 import FormRow from "./FormRow";
+import { useLogin } from "../hooks/useLogin";
 
 const LoginForm = () => {
-  const { control ,handleSubmit } = useForm();
+  const { control, handleSubmit } = useForm();
+  const { mutate,isPending } = useLogin();
 
   const onSubmit = (data) => {
-    console.log(data);
+    mutate({email:data.email, password:data.password});
   }
 
   return (
-    <Form btnContent={"Sign in"} linkType={"signUp"} onPress = {handleSubmit(onSubmit)}>
+    <Form btnContent={"Sign in"} linkType={"signUp"} isLoading={isPending} onPress = {handleSubmit(onSubmit)}>
       <Controller
         control={control}
         name="email"
